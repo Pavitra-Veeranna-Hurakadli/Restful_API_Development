@@ -1,0 +1,12 @@
+[
+  {
+    "id": 3,
+    "title": "Python Basics",
+    "author": "Guido van Rossum"
+  },
+  {
+    "id": 4,
+    "title": "Advanced Python",
+    "author": "Guido van Rossum"
+  }
+]
